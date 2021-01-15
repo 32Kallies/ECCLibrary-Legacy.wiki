@@ -1,0 +1,20 @@
+**Notice: I will not cover the basics of AssetBundles. You can look that up on your own.**
+
+## Creating AssetBundles for ECC
+* Ensure the AssetBundle has a unique name (for example **not** something like `assets`).
+  * Ensure all assets to be used are included in the bundle.
+* Tip: Tagging the "parent folder" with an AssetBundle should include all files inside that folder in the built AssetBundle.
+* Transparent and/or Cutout materials should have the word `Transparent` or `Cutout` in the name, respectively.
+  * Example: `GhostLeviathanMaterial_Transparent`.
+* All image files except "Scanner popups" should be imported as Texture2Ds.
+  * Scanner popups should be imported as Sprites.
+* When you are done, build the AssetBundle.
+
+## Including the AssetBundle in your mod folder
+* Create a folder in your mod folder called `Assets`.
+* Place the built AssetBundle inside the Assets folder.
+* It is not necessary to place the `.manifest` folder in the Assets folder.
+
+## Loading the AssetBundle
+* Loading the AssetBundle is a simple task and is done by ECC for the most part.
+* Add this line to your patch method: `yourAssetBundle = ECCHelpers.LoadAssetBundleFromAssetsFolder(Assembly.GetExecutingAssembly(), "the name of your asset bundle");` and replace the `assetsFileName` parameter with the name of your AssetBundle file.
