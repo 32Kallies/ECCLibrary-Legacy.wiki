@@ -6,3 +6,9 @@
     * Simply include any audio files related to the mod in the Asset Bundle.
         * Multiple audio files used for the same thing, for example Idle sounds, should all start with a common prefix.
         * There should not be two audio clips with the same name.
+
+## Using the ECCAudio class
+The ECCAudio class helps with caching audio clips at patch time and grabbing them at runtime. There are a few basic functions you will use related to this.
+* `ECCAudio.RegisterClips(AssetBundle assetBundle)`: registers _all_ audio clips from the given AssetBundle into ECC. Should be done before patching. Certain creature behaviors, including the RoarAbilitySettings override, require clips to be registered.
+* `ECCAudio.CreateClipPool(string startingLetters)`: returns a new clip pool, filled with ALL registered clips with names starting with `startingLetters`.
+* `LoadAudioClip(string name)`: simply loads an audio clip by the given name.
