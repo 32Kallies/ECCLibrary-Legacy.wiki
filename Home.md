@@ -1,0 +1,1 @@
+Welcome to the ECC Library wiki! I will use this to answer FAQs and give some small tutorials on certain things.
