@@ -9,6 +9,6 @@
 
 ## Using the ECCAudio class
 The ECCAudio class helps with caching audio clips at patch time and grabbing them at runtime. There are a few basic functions you will use related to this.
-* `ECCAudio.RegisterClips(AssetBundle assetBundle)`: registers _all_ audio clips from the given AssetBundle into ECC. Should be done before patching. Certain creature behaviors, including the RoarAbilitySettings override, require clips to be registered.
+* `ECCAudio.RegisterClips(AssetBundle assetBundle)`: registers _all_ audio clips from the given AssetBundle into ECC. Should be done while patching. Certain creature behaviors, including the RoarAbilitySettings override, require clips to be registered.
 * `ECCAudio.CreateClipPool(string startingLetters)`: returns a new clip pool, filled with ALL registered clips with names starting with `startingLetters`.
 * `LoadAudioClip(string name)`: simply loads an audio clip by the given name.
