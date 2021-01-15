@@ -15,7 +15,8 @@ The ECCAudio class helps with caching audio clips at patch time and grabbing the
     * For example, `ECCAudio.CreateClipPool("FishIdle");` may return a clip pool containing the following AudioClips: `FishIdle1, FishIdle2, FishIdle3`.
 * `LoadAudioClip(string name)`: simply loads an audio clip by the given name.
 
-## Simple steps
+## Simple steps to get basic audio support
 1. Include the AudioClips in your AssetBundle
 2. Build the AssetBundle and move it into the Assets folder.
 3. In your patch method, after loading the AssetBundle, simply call `ECCAudio.RegisterClips(assetBundle);`
+4. Use the RoarAbilitySettings override to add idle sounds.
