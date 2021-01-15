@@ -1,4 +1,4 @@
-## Including your own custom audio.
+## Information on including your own custom audio.
 * ECC uses Unity's audio system.
     * This audio system does not work very well with Subnautica.
     * However until we find out how Subnautica handles sound we will have to do this.
