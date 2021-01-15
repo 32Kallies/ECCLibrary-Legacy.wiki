@@ -1,4 +1,17 @@
-You want to begin setting up a mod like usual. Make sure to reference SMLHelper and ECCLibrary.
+You want to begin setting up a mod like usual.
+
+You will want to reference the following DLLS:
+* In `Subnautica\Subnautica_Data\Managed`:
+    * `Assembly-CSharp`
+    * `Assembly-CSharp-firstpass`
+    * `UnityEngine.AssetBundleModule`
+    * `UnityEngine.AudioModule`
+    * `UnityEngine.CoreModule`
+* DLLs from other mods:
+    * `ECCLibrary`
+    * `SMLHelper`
+* In `Subnautica\BepInEx\plugins\QModManager`:
+    * `QModInstaller`
 
 In your patch file, make sure to add `using ECCLibrary;`.
 
