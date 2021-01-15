@@ -5,6 +5,7 @@
 * On the bright side, Unity's audio system is very easily compatible with AssetBundles.
     * Simply include any audio files related to the mod in the Asset Bundle.
         * Multiple audio files used for the same thing, for example Idle sounds, should all start with a common prefix.
+            * For example: `FishIdle1, FishIdle2, FishIdle3`
         * There should not be two audio clips with the same name.
 
 ## Using the ECCAudio class
