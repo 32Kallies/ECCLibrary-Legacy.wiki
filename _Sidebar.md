@@ -1,3 +1,6 @@
 This wiki is work in progress. Feel free to contribute.
 
 [Home](https://github.com/LeeTwentyThree/ECCLibrary/wiki)
+
+### Setting up a mod
+[Basic start guide](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Setting-up-a-mod-using-ECC)
