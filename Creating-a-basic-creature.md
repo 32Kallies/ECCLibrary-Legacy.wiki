@@ -10,6 +10,7 @@ Once you have set up your asset bundle and main patch method you are ready to ge
     * To do that (In Visual Studio), simply click on the class name and press `Ctrl + .` and you should see all the actions that I listed, plus a few more.
 * Please fill out all these overrides. Leaving **any** override as `throw new NotImplementedException();` **will** cause errors.
     * Most of these overrides are documented! Simply hover over their names and it should show a short description.
+* There is much more to it than this, but we should make sure it is working first.
 
 ### An example of what it may look like now:
 ```
@@ -19,9 +20,9 @@ using UnityEngine;
 
 namespace DeExtinctionMod
 {
-    public class TestCreature : CreatureAsset
+    public class ExampleCreature : CreatureAsset
     {
-        public TestCreature(string classId, string friendlyName, string description, GameObject model, Texture2D spriteTexture) : base(classId, friendlyName, description, model, spriteTexture)
+        public ExampleCreature(string classId, string friendlyName, string description, GameObject model, Texture2D spriteTexture) : base(classId, friendlyName, description, model, spriteTexture)
         {
         }
 
@@ -44,6 +45,37 @@ namespace DeExtinctionMod
         {
             liveMixinData.maxHealth = 20f;
         }
+    }
+}
+```
+
+## Patching your creature into the game
+* Go to the main Patch method in your mod.
+* Create a new static field 
+* Set that new static field to a new instance of your CreatureAsset using the constructor you made (after you do the AssetBundle stuff).
+* Access that creature asset instance and call its Patch method.
+
+### Your main mod file should now look something like this:
+```
+using QModManager.API.ModLoading;
+using ECCLibrary;
+using UnityEngine;
+
+[QModCore]
+public static class QPatch
+{
+    public static AssetBundle assetBundle;
+    public static ExampleCreature exampleCreature;
+
+    [QModPatch]
+    public static void Patch()
+    {
+        assetBundle = ECCHelpers.LoadAssetBundleFromAssetsFolder(Assembly.GetExecutingAssembly(), "deextinctionassets");
+        ECCAudio.RegisterClips(assetBundle);
+
+        exampleCreature
+= new ExampleCreature("ExampleCreature", "Example creature", "An example creature. Does not really exist.", assetBundle.LoadAsset<GameObject>("ExampleCreaturePrefab"), assetBundle.LoadAsset<Texture2D>("ExampleCreatureIcon"));
+        exampleCreature.Patch();
     }
 }
 ```
