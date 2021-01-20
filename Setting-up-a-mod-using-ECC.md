@@ -40,4 +40,4 @@ public static class QPatch
     }
 }
 ```
-Now you are ready to begin writing your own creatures.
+Now you are ready to begin [writing your own creatures](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-a-basic-creature).
