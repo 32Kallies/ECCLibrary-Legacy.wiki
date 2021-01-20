@@ -1,4 +1,4 @@
-Once you have set up your asset bundle and main patch method you are ready to get started on your first creature.
+Once you have set up your asset bundle and mod framework, you are ready to get started on your first creature.
 
 ## Step one: Creature class
 * Create a new class and name it something unique.
