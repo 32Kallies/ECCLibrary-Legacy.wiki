@@ -46,7 +46,7 @@ using UnityEngine;
     }
 ```
 
-## Patching your creature into the game
+## Step three: Patching your creature into the game
 * Go to the main Patch method in your mod.
 * Create a new static field 
 * Set that new static field to a new instance of your CreatureAsset using the constructor you made (after you do the AssetBundle stuff).
