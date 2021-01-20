@@ -3,7 +3,8 @@
 ## Creating AssetBundles for ECC
 * Ensure the AssetBundle has a unique name (for example **not** something like `assets`).
   * Ensure all assets to be used are included in the bundle.
-* Tip: Tagging the "parent folder" with an AssetBundle should include all files inside that folder in the built AssetBundle.
+* Tip: Tagging the "parent folder" of all your assets with an AssetBundle should include all files inside that folder in the built AssetBundle.
+* All creatures should be prefabs. This creature requires a model and a collider at minimum.
 * Transparent and/or Cutout materials should have the word `Transparent` or `Cutout` in the name, respectively.
   * Example: `GhostLeviathanMaterial_Transparent`.
 * All image files except "Scanner popups" should be imported as Texture2Ds.
