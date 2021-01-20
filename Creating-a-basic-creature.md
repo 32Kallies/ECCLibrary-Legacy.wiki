@@ -18,8 +18,6 @@ using ECCLibrary;
 using UnityEngine;
 //any other necessary 'using statements'
 
-namespace DeExtinctionMod
-{
     public class ExampleCreature : CreatureAsset
     {
         public ExampleCreature(string classId, string friendlyName, string description, GameObject model, Texture2D spriteTexture) : base(classId, friendlyName, description, model, spriteTexture)
@@ -46,7 +44,6 @@ namespace DeExtinctionMod
             liveMixinData.maxHealth = 20f;
         }
     }
-}
 ```
 
 ## Patching your creature into the game
