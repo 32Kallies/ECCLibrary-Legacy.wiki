@@ -79,3 +79,5 @@ public static class QPatch
     }
 }
 ```
+
+Now you should be able to spawn your creature in game with the `spawn` command. For example, with the code above, you would do `spawn examplecreature`.
