@@ -24,6 +24,7 @@ Example:
 using QModManager.API.ModLoading;
 using ECCLibrary;
 using UnityEngine;
+using System.Reflection;
 
 [QModCore]
 public static class QPatch
