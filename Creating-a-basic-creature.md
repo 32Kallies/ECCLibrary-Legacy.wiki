@@ -24,8 +24,6 @@ using UnityEngine;
         {
         }
 
-        public override TechType CreatureTraitsReference => TechType.Peeper;
-
         public override BehaviourType BehaviourType => BehaviourType.SmallFish;
 
         public override LargeWorldEntity.CellLevel CellLevel => LargeWorldEntity.CellLevel.Near;
