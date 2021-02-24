@@ -7,7 +7,7 @@ Once you have set up your asset bundle and mod framework, you are ready to get s
 ## Step two: Basic overrides 
 * You should have some errors at this point.
 * Automatically implement the abstract class and automatically generate the constructor.
-    * To do that (In Visual Studio), simply click on the class name and press `Ctrl + .` and you should see all the actions that I listed, plus a few more.
+    * To do that (In Visual Studio), simply select the class name and press `Ctrl + .` and you should see all the actions that I listed, plus a few more.
 * Please fill out all these overrides. Leaving **any** override as `throw new NotImplementedException();` **will** cause errors.
     * Most of these overrides are documented! Simply hover over their names and it should show a short description.
 * There is much more to it than this, but we should make sure it is working first.
