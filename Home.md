@@ -7,3 +7,4 @@ Things I recommend you to be familiar with first:
 * QModManager & [SMLHelper](https://github.com/SubnauticaModding/SMLHelper/wiki) and general Subnautica modding
   * The amount of code needed to get a basic creature mod up and running _is very minimal_. This requirement is for the more advanced creature mods.
 * Unity Engine
+  * You will need to use the Unity Engine to create an Asset Bundle to load custom models into the game.
