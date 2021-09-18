@@ -69,6 +69,7 @@ The code may look different if Properties were added/made obsolete since the cre
 
         public override SmallVehicleAggressivenessSettings AggressivenessToSmallVehicles => new SmallVehicleAggressivenessSettings(0.5f, 25f); // aggressive to seamoths within 25 meters of the creature
 
+        ...
 
         public override void AddCustomBehaviour(CreatureComponents components)
         {
