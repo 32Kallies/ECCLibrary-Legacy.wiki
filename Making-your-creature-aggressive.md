@@ -31,9 +31,9 @@ Remarks:
 * If you want more fine control over your Creature's targeting, do not hesitate to create your own Aggressiveness component.
 * Most Creatures call method multiple times, so they can target different EcoTargetTypes.
 * Some of the EcoTargetType values may be confusing.
- * EcoTargetType.Small includes most small fish.
- * EcoTargetType.Medium includes Rabbit Rays and Peepers.
- * EcoTargetType.Shark includes most aggressive fauna besides leviathans, and the player for reasons unknown
+  * EcoTargetType.Small includes most small fish.
+  * EcoTargetType.Medium includes Rabbit Rays and Peepers.
+  * EcoTargetType.Shark includes most aggressive fauna besides leviathans, and the player for reasons unknown
 * Reaper Leviathans have an aggressionSpeed of 2 and stalkers have an aggresionSpeed of 1. Oddly enough the Sea Dragon is only 1 per second.
 
 ***
@@ -51,4 +51,4 @@ A property that defines the aggressiveness to small vehicles. This is very simpl
 Remarks
 * The Creature will target any vehicle in range of MaxRange and increase its aggression stat at a rate which is defined by the Aggression parameter of the struct
 * Internally, adds the AggressiveToPilotingVehicle component to the creature
- * Only if the aggression value is greater than 0, otherwise there is no point.
+  * Only if the aggression value is greater than 0, otherwise there is no point.
