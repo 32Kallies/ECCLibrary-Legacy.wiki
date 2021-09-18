@@ -48,7 +48,7 @@ A property that defines how this creature will attack things. You should overrid
 
 A property that defines the aggressiveness to small vehicles. This is very simple and the struct only takes in two parameters.
 
-Remarks
+Remarks:
 * The Creature will target any vehicle in range of MaxRange and increase its aggression stat at a rate which is defined by the Aggression parameter of the struct
 * Internally, adds the AggressiveToPilotingVehicle component to the creature
   * Only if the aggression value is greater than 0, otherwise there is no point.
