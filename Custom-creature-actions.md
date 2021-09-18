@@ -38,7 +38,7 @@ class CustomBreatheFireAction : CreatureAction
      
     private void SpawnFirePrefab()
     {
-        ...
+        ErrorMessage.AddMesage("Spawn fire!"); // shows "Spawn fire!" on the top-left of the screen.
     }
 }
 ```
