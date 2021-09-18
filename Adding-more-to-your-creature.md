@@ -18,7 +18,7 @@ Note how the Reaper Leviathan's tail is not rigid.
 Here is an example of trail managers NOT working in-game:
 https://www.youtube.com/watch?v=w-VH3PL91FI&ab_channel=sewlek
 
-Trail managers can be added easily by calling the `CreateTrail` method in your AddCustomBehaviour implementation. 
+Trail managers can be added easily by calling the `CreateTrail` method in your CreatureAsset's `AddCustomBehaviour` implementation. 
 
 CreateTrail has two overloads. One simply takes in a GameObject and creates a trail out of that GameObject and _all_ of its children. The other overload lets you manually define the bones that will be inclued in the Trail Manager (make sure they are in order!).
 
