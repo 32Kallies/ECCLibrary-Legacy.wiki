@@ -6,7 +6,7 @@ This page will act as a general guide to using certain ECC features for creature
 
 https://github.com/LeeTwentyThree/ECCLibrary/wiki/Making-your-creature-aggressive
 
-# Trails
+# Trail Managers
 
 https://github.com/LeeTwentyThree/ECCLibrary/wiki/Trail-Managers
 
