@@ -21,6 +21,6 @@ It's preferred to have only ONE collider, but it's completely okay if your levia
 ## 4. Make sure it looks right in unity
 Place it in a scene, tweak animator parameters at runtime, etc...
 
-# Visual example:
+# Visual example (open externally to zoom in):
 
 ![Screenshot of the Unity Editor](https://github.com/LeeTwentyThree/ECCLibrary/blob/main/Wiki/Media/PrefabSetup.png)
