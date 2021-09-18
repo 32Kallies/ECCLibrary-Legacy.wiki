@@ -6,9 +6,13 @@ Below I will list properties you should override and methods you should call in 
 
 ***
 
-```public virtual bool EnableAggression {get; }```
+```public virtual bool EnableAggression { get; }```
 
 You must override this property and set it to true if you want aggression to work correctly on this creature. It is only used internally by ECC and not directly by Subnautica, but still remember to set it to true!
+
+Remarks:
+* This property is from the beginning of ECC. Looking back on it, this is not necessary, and is just a relic of the past. It may become obsolete at some point.
+ * On an internal level, all this Property is used for is to check whether the AttackSettings and AggressivenessToSmallVehicles Properties will be used or not.
 
 ***
 
@@ -34,6 +38,17 @@ Remarks:
 
 ***
 
-```public virtual AttackLastTargetSettings AttackSettings {get; }```
+```public virtual AttackLastTargetSettings AttackSettings { get; }```
 
 A property that defines how this creature will attack things. You should override this so you can have fine control over how your creature works.
+
+***
+
+```public virtual SmallVehicleAggressivenessSettings AggressivenessToSmallVehicles { get; }```
+
+A property that defines the aggressiveness to small vehicles. This is very simple and the struct only takes in two parameters.
+
+Remarks
+* The Creature will target any vehicle in range of MaxRange and increase its aggression stat at a rate which is defined by the Aggression parameter of the struct
+* Internally, adds the AggressiveToPilotingVehicle component to the creature
+ * Only if the aggression value is greater than 0, otherwise there is no point.
