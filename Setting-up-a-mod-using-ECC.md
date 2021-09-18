@@ -1,4 +1,4 @@
-You want to begin setting up a mod like usual.
+You want to begin setting up a mod like usual. Unfortunately, I do not have the time right now to explain that. Take a look at [this](https://mroshaw.github.io/Subnautica/?) guide.
 
 ### References
 
