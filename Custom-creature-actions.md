@@ -1,11 +1,55 @@
-### Custom CreatureActions
+## Vanilla CreatureActions
+If you want to add a CreatureAction to your creature that already exists, you can simply add a `prefab.AddComponent<CreatureActionType>()` call into your AddCustomBehaviour implementation. Use DNSpy or another decompiler to determine what fields you must set on that newly added component, so there are no NREs.
+
+## Custom CreatureActions
 If you want to add custom behavior (that does NOT exist in vanilla) to a fish, it is actually relatively simple. You begin by creating a new class which inherits from CreatureAction (from the Assembly-CSharp dll). You then override whichever virtual methods you think are necessary for this behavior.
 
 After you have created the class that inherits from CreatureAction, you just attach that component and assign whatever fields that may be necessary.
 
-### Vanilla CreatureActions
-You then 
-If you want to add a CreatureAction to your creature that already exists, you can simply add a `prefab.AddComponent<CreatureActionType>()` call into your AddCustomBehaviour implementation. Use DNSpy or another decompiler to determine what fields you must set on that newly added component, so there are no NREs.
+### Example:
+```
+...
+// swims to the map center and spawns fire every 0.5 seconds when the Aggression is high enough. a silly example, I know.
+class CustomBreatheFireAction : CreatureAction 
+{
+    private float timeSpawnFireAgain;
+    private float kFireSpawnInterval = 0.5f;
+
+    public override float Evaluate(Creature creature)
+    {
+        if (creature.Aggression.Value > 0.5f) // the aggression value of a creature is primarily used by the AggressiveWhenSeeTarget (which will be explained in another page)
+            return 1f;
+        else
+            return 0f;
+    }
+
+    public override void Perform(Creature creature, float deltaTime)
+    {
+        swimBehaviour.SwimTo(new Vector3(0f, 0f, 0f), 3f); // swim to 0,0,0 at a velocity of 3 m/s (might not be exactly 3 m/s)
+
+        // spawn fire every 0.5 seconds
+        if (Time.time > timeSpawnFireAgain)
+        {
+             SpawnFirePrefab();
+             timeSpawnFireAgain = Time.time + kFireSpawnInterval;
+        }
+    }
+     
+    private void SpawnFirePrefab()
+    {
+        ...
+    }
+}
+```
+
+```
+...
+public override void AddCustomBehaviour(CreatureComponents components)
+{
+    CustomBreatheFireAction customAction = prefab.AddComponent<CustomBreatheFireAction>();
+}
+...
+```
 
 ## CreatureAction methods:
 `public virtual void Awake()`
