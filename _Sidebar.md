@@ -5,6 +5,9 @@ This wiki is work in progress. Feel free to contribute.
 ### Setting up an ECC mod
 [Basic start guide](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Setting-up-a-mod-using-ECC)
 
+### Unity setup
+[Asset bundles](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-&-loading-AssetBundles-for-ECC)
+
 ### Creating a creature
 * [Getting the basics working](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-a-basic-creature)
 * [Aggression](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Making-your-creature-aggressive)
