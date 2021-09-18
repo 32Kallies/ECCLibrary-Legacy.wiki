@@ -25,7 +25,7 @@ You will want a static reference to your AssetBundle in your mod class. The firs
 ### Audio
 If your mod uses custom audio, in the next line you should access `ECCAudio.RegisterClips` to load all clips from your AssetBundle into ECC's audio list. [For more info click here.](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Audio-with-ECC)
 
-Note: The Unity audio system may soon become obsolete in terms of modding, as new methods are added into ECC for creating FMOD assets. With how ECC works, using ECCAudio at all is **completely** optional.
+Note: The Unity audio system may soon become obsolete in terms of modding, as new methods are added into SMLHelprt for creating FMOD assets. With how ECC works though, using ECCAudio/Unity Audio at all is **completely** optional.
 
 Example:
 ```
