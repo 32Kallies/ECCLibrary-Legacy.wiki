@@ -1,5 +1,5 @@
 # Initial remarks
-So, you want to make a new aggressive fish, huh? A shark? A leviathan? Fun fact: Mods with aggressive leviathans seem to get a disproportion amount of downloads compared to those who don't. Unfortunately, that also means peaceful fish go underappreciated. If placed correctly and given unique gimmicks, custom aggressive fauna can have a massive influence on the gameplay. So, let's get into starting on this.
+So, you want to make a new aggressive fish, huh? A shark? A leviathan? Fun fact: Mods with aggressive leviathans seem to get a disproportionate amount of downloads compared to those who don't. Unfortunately, that also means peaceful fish go underappreciated. If placed correctly and given unique gimmicks, custom aggressive fauna can have a massive influence on the gameplay. So, let's get into starting on this.
 
 # CreatureAsset properties/methods related to aggression
 Below I will list properties you can override and methods you can call in your CreatureAsset that relate to aggression.
