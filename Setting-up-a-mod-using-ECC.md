@@ -52,7 +52,7 @@ public static class QPatch
 }
 ```
 
-# Options for what to do yet
+# Options for what to do next
 
 If you want to start by setting up your mod Unity project (for assets) click [here](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-&-loading-AssetBundles-for-ECC).
 
