@@ -8,7 +8,7 @@ https://github.com/LeeTwentyThree/ECCLibrary/wiki/Making-your-creature-aggressiv
 
 # Trails
 
-
+https://github.com/LeeTwentyThree/ECCLibrary/wiki/Trail-Managers
 
 # Custom actions
 
