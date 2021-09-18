@@ -13,6 +13,7 @@ Once you have set up your asset bundle and mod framework, you are ready to get s
 * There is much more to it than this, but we should make sure it is working first.
 
 ### An example of what it may look like now:
+It may look different if new abstract properties were added/made obsolete since the creation of this guide.
 ```
 using ECCLibrary;
 using UnityEngine;
