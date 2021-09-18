@@ -14,6 +14,7 @@ class CustomBreatheFireAction : CreatureAction
 {
     private float timeSpawnFireAgain;
     private float kFireSpawnInterval = 0.5f;
+    public GameObject firePrefab;
 
     public override float Evaluate(Creature creature)
     {
@@ -47,6 +48,7 @@ class CustomBreatheFireAction : CreatureAction
 public override void AddCustomBehaviour(CreatureComponents components)
 {
     CustomBreatheFireAction customAction = prefab.AddComponent<CustomBreatheFireAction>();
+    customAction.firePrefab = Mod.assetBundle.LoadAsset<GameObject>("FirePrefab");
 }
 ...
 ```
