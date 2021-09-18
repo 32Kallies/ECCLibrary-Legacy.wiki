@@ -1,6 +1,6 @@
 Once you have set up your asset bundle and mod framework, you are ready to get started on your first creature.
 
-## Step one: Creature class
+## Step one: Creature asset class
 * Create a new class and name it something unique.
 * Add these two lines to the top: `using ECCLibrary;` and `using UnityEngine;`.
 * Also ensure this class inherits from CreatureAsset.
