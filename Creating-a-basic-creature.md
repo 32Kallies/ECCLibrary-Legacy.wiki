@@ -3,7 +3,7 @@ Once you have set up your asset bundle and mod framework, you are ready to get s
 ## Step one: Creature asset class
 * Create a new class and name it something unique.
 * Add these two lines to the top: `using ECCLibrary;` and `using UnityEngine;`.
-* Also ensure this class inherits from ECCLibrary.CreatureAsset.
+* Also ensure this class inherits from `ECCLibrary.CreatureAsset`.
 ## Step two: Basic overrides 
 * You should have some errors at this point.
 * Automatically implement the abstract class and automatically generate the constructor.
