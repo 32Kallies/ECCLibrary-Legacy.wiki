@@ -54,6 +54,6 @@ public static class QPatch
 
 # Options for what to do next
 
-If you want to start by setting up your mod Unity project (for assets) click [here](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-&-loading-AssetBundles-for-ECC).
+If you want to start by setting up your mod Unity project (so your mod can have custom assets) click [here](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-&-loading-AssetBundles-for-ECC).
 
 If you are ready to begin writing your own creatures, click [here](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-a-basic-creature).
