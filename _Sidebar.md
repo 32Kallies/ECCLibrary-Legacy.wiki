@@ -7,4 +7,5 @@ This wiki is work in progress. Feel free to contribute.
 
 ### Creating a creature
 * [Getting the basics working](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-a-basic-creature)
+* [Aggression](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Making-your-creature-aggressive)
 * [Adding more behavior to your creatures](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Custom-creature-actions)
