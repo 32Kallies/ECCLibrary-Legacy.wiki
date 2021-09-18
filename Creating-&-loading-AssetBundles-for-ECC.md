@@ -9,6 +9,7 @@
   * Example: `GhostLeviathanMaterial_Transparent`.
 * All image files except "Scanner popups" should be imported as Texture2Ds.
   * Scanner popups should be imported as Sprites.
+  * WARNING: Texture2Ds look much worse than Sprites. In the future, ECC may be converted to use Sprites instead. But for now, this is not the case. If you want, you can override the ECC methods to use sprites.
 * When you are done, build the AssetBundle.
 
 ## Including the AssetBundle in your mod folder
