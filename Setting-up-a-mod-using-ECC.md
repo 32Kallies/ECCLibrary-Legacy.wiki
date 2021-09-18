@@ -1,6 +1,8 @@
+# Setting up your C# project
+
 You want to begin setting up a mod like usual. Unfortunately, I do not have the time right now to explain that. Take a look at [this](https://mroshaw.github.io/Subnautica/?) guide.
 
-### References
+## References
 
 You will want to reference the following DLLS in your C# project:
 * In `Subnautica\Subnautica_Data\Managed`:
@@ -49,5 +51,9 @@ public static class QPatch
     }
 }
 ```
+
+# Options for next step
+
 If you want to start setting up your mod Unity project (for assets) click [here](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-&-loading-AssetBundles-for-ECC).
+
 If you are ready to begin writing your own creatures, click [here](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-a-basic-creature).
