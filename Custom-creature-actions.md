@@ -20,7 +20,7 @@ class CustomBreatheFireAction : CreatureAction
         if (creature.Aggression.Value > 0.5f) // the aggression value of a creature is primarily used by the AggressiveWhenSeeTarget (which will be explained in another page)
             return 1f; // 1f is a very high evaluate priority. this creature action is almost guaranteed to be performed.
         else
-            return 0f; // 0f is a very low evaluate priority, and will likely not be performed.
+            return 0f; // 0f is a very low evaluate priority, and as long as this action is returning 0 it will never be performed.
     }
 
     public override void Perform(Creature creature, float deltaTime)
