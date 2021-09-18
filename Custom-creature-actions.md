@@ -1,5 +1,5 @@
 ## Vanilla CreatureActions
-If you want to add a CreatureAction to your creature that already exists, you can simply add a `prefab.AddComponent<CreatureActionType>()` call into your AddCustomBehaviour implementation. Use DNSpy or another decompiler to determine what fields you must set on that newly added component, so there are no NREs.
+If you want to add a CreatureAction to your creature that already exists, you can simply add a `prefab.AddComponent<CreatureActionType>()` call into your AddCustomBehaviour implementation. Use dnSpy or another decompiler to determine what fields you must set on that newly added component, so there are no NREs.
 
 ## Custom CreatureActions
 If you want to add custom behavior (that does NOT exist in vanilla) to a fish, it is actually relatively simple. You begin by creating a new class which inherits from CreatureAction (from the Assembly-CSharp dll). You then override whichever virtual methods you think are necessary for this behavior.
