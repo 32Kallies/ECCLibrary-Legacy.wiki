@@ -52,3 +52,29 @@ Remarks:
 * The Creature will target any vehicle in range of MaxRange and increase its aggression stat at a rate which is defined by the Aggression parameter of the struct
 * Internally, adds the AggressiveToPilotingVehicle component to the creature
   * Only if the aggression value is greater than 0, otherwise there is no point.
+
+***
+
+# Example
+Below an example of the implementation of a creature that hunts the player, sharks, and small vehicles is shown.
+The code may look different if Properties were added/made obsolete since the creation of this guide.
+```
+...
+
+    public class ExampleShark : CreatureAsset
+    {
+        ...
+
+        public override bool EnableAggression => true;
+
+        public override SmallVehicleAggressivenessSettings AggressivenessToSmallVehicles => new SmallVehicleAggressivenessSettings(0.5f, 25f); // aggressive to seamoths within 25 meters of the creature
+
+
+        public override void AddCustomBehaviour(CreatureComponents components)
+        {
+            MakeAggressiveTo(25f, 1, EcoTargetType.Shark, 0.1f, 0.67f); // aggressive to sharks (which include the player) within 25 meters, if the hunger is greater than 0.1, and increases aggression at a rate of 0.67 points per second
+        }
+
+        ...
+    }
+```
