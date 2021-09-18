@@ -20,3 +20,7 @@ The ECCAudio class helps with caching audio clips at patch time and grabbing the
 2. Build the AssetBundle and move it into the Assets folder.
 3. In your patch method, after loading the AssetBundle, simply call `ECCAudio.RegisterClips(assetBundle);`
 4. Use the RoarAbilitySettings override to add idle sounds.
+
+## Visual example of how audio should be setup in unity:
+
+![](https://github.com/LeeTwentyThree/ECCLibrary/blob/main/Wiki/Media/AudioSetup.png)
