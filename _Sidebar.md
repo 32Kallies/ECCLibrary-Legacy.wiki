@@ -13,4 +13,5 @@ This wiki is work in progress. Feel free to contribute.
 * [Getting the basics working](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-a-basic-creature)
 * [Adding more to your creature](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Adding-more-to-your-creature)
   * [Aggression](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Making-your-creature-aggressive)
+  * [Trail Managers](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Trail-Managers)
   * [Adding special behavior to your creatures](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Custom-creature-actions)
