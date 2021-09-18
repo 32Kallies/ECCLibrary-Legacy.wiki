@@ -21,7 +21,7 @@ Parameters:
 * maxSearchRings: Search rings are a rather arbitrary thing, but they tie in with the maxRange. Most smaller sharks use 1 search ring, while Reaper Leviathans and Sea Dragons use 3.
 * ecoTarget: This Creature will _only_ target creatures with the specified EcoTargetType.
 * hungerThreshold: This creature will only look for creatures of the specified EcoTargetType if this Creature's hunger stat is above that value. Set to 0 for it to always attack.
-* aggressionSpeed: The rate at which this Creature's aggressive stat increases while it has its eyes on a target.
+* aggressionSpeed: The rate at which this Creature's aggressive stat increases per second while it has its eyes on a target.
 
 Remarks:
 * If you want more fine control over your Creature's targeting, do not hesitate to create your own Aggressiveness component.
@@ -30,6 +30,7 @@ Remarks:
  * EcoTargetType.Small includes most small fish.
  * EcoTargetType.Medium includes Rabbit Rays and Peepers.
  * EcoTargetType.Shark includes most aggressive fauna besides leviathans, and the player for reasons unknown
+* Reaper Leviathans have an aggressionSpeed of 2 and stalkers have an aggresionSpeed of 1. Oddly enough the Sea Dragon is only 1 per second.
 
 ***
 
