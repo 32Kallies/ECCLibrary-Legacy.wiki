@@ -13,6 +13,8 @@ Trails, known in the code as TrailManagers, are groups of bones on creatures tha
 Here is a video by a developer showing trail managers working in-game:
 https://www.youtube.com/watch?v=5HY6S9uMnMs&ab_channel=sewlek
 
+Note how the Reaper Leviathan's tail is not rigid.
+
 Here is an example of trail managers NOT working in-game:
 https://www.youtube.com/watch?v=w-VH3PL91FI&ab_channel=sewlek
 
