@@ -6,7 +6,7 @@
 * Tip: Tagging the "parent folder" of all your assets with an AssetBundle should include all files inside that folder in the built AssetBundle.
 * All creatures should be prefabs. This creature requires a model and a collider at minimum.
 * Transparent and/or Cutout materials should have the word `Transparent` or `Cutout` in the name, respectively.
-  * Example: `GhostLeviathanMaterial_Transparent`.
+  * Example: `GhostLeviathanMaterial_Transparent.mat`.
 * All image files except "Scanner popups" should be imported as Texture2Ds.
   * Scanner popups should be imported as Sprites.
   * **WARNING**: Texture2Ds look much worse than Sprites. In the future, ECC may be converted to use Sprites instead. But for now, this is not the case. If you want, you can override the ECC methods to use sprites.
