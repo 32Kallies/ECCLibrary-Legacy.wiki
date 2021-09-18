@@ -1,6 +1,8 @@
 You want to begin setting up a mod like usual.
 
-You will want to reference the following DLLS:
+### References
+
+You will want to reference the following DLLS in your C# project:
 * In `Subnautica\Subnautica_Data\Managed`:
     * `Assembly-CSharp`
     * `Assembly-CSharp-firstpass`
