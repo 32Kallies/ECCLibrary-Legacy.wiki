@@ -6,13 +6,13 @@ Below I will list properties you should override and methods you should call in 
 
 ***
 
-`public virtual bool EnableAggression {get; }`
+```public virtual bool EnableAggression {get; }```
 
 You must override this property and set it to true if you want aggression to work correctly on this creature. It is only used internally by ECC and not directly by Subnautica, but still remember to set it to true!
 
 ***
 
-`void MakeAggressiveTo(float maxRange, int maxSearchRings, EcoTargetType ecoTarget, float hungerThreshold, float aggressionSpeed)`
+```void MakeAggressiveTo(float maxRange, int maxSearchRings, EcoTargetType ecoTarget, float hungerThreshold, float aggressionSpeed)```
 
 Call this method as many times as needed in your "AddCustomBehaviour" implementation. Each call adds a `AggressiveWhenSeeTarget` component with the given settings.
 
@@ -34,6 +34,6 @@ Remarks:
 
 ***
 
-`public virtual AttackLastTargetSettings AttackSettings {get; }`
+```public virtual AttackLastTargetSettings AttackSettings {get; }```
 
 A property that defines how this creature will attack things. You should override this so you can have fine control over how your creature works.
