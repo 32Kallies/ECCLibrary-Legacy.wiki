@@ -2,8 +2,8 @@
 Every creature that is seen in-game should have a prefab in the AssetBundle.
 
 # Steps
-## 1. Create an empty GameObject
-This GameObject will be your prefab. Name that new GameObject to the name of your creature (it doesn't really matter what it is, just make sure it's something unique and something you will remember). Drag that new named GameObject from the scene hierarchy and into the project folder. Make sure it is included in the AssetBundle. You may now delete the GameObject you created in the scene, because you will instead be editing it as an actual prefab.
+## 1. Create an empty GameObject and save it as a Prefab
+This GameObject will be your prefab. Name that new GameObject to the name of your creature (it doesn't really matter what it is, just make sure it's something unique and something you will remember). Drag that new named GameObject from the scene hierarchy and into the project window. Make sure it is included in the AssetBundle. You may now delete the GameObject you created in the scene, because you will instead be editing it as an actual prefab.
 ## 2. Add the model
 Drag the model inside of this prefab. Make sure it looks right and is the right scale.
 
