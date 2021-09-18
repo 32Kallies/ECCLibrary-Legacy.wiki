@@ -8,7 +8,7 @@ Below I will list properties you should override and methods you should call in 
 
 `public virtual bool EnableAggression {get; }`
 
-You must override this property and set to true if you want aggression to work correctly on this creature. It is only used internally by ECC and not directly by Subnautica, but still remember to set it to true!
+You must override this property and set it to true if you want aggression to work correctly on this creature. It is only used internally by ECC and not directly by Subnautica, but still remember to set it to true!
 
 ***
 
