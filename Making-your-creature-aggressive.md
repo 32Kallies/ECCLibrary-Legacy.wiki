@@ -12,9 +12,9 @@ You must override this property and set it to true if you want aggression to wor
 
 ***
 
-```void MakeAggressiveTo(float maxRange, int maxSearchRings, EcoTargetType ecoTarget, float hungerThreshold, float aggressionSpeed)```
+```protected AggressiveWhenSeeTarget MakeAggressiveTo(float maxRange, int maxSearchRings, EcoTargetType ecoTarget, float hungerThreshold, float aggressionSpeed)```
 
-Call this method as many times as needed in your "AddCustomBehaviour" implementation. Each call adds a `AggressiveWhenSeeTarget` component with the given settings.
+Call this method as many times as needed in your "AddCustomBehaviour" implementation. On the internal level, each call adds an AggressiveWhenSeeTarget component with values adjusted based on the given parameters.
 
 Parameters:
 * maxRange: The max range in meters that this Creature can target creatures of this EcoTargetType.
