@@ -30,8 +30,7 @@ If your mod uses custom audio, in the next line you should access `ECCAudio.Regi
 Note: The Unity audio system may soon become obsolete in terms of modding, as new methods are added into SMLHelprt for creating FMOD assets. With how ECC works though, using ECCAudio/Unity Audio at all is **completely** optional.
 
 Example:
-```
-csharp
+```csharp
 using QModManager.API.ModLoading;
 using ECCLibrary;
 using UnityEngine;
