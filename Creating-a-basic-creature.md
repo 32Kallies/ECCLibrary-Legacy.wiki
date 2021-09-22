@@ -14,7 +14,7 @@ Once you have set up your asset bundle and mod framework, you are ready to get s
 
 ### An example of what it may look like now:
 It may look different if new abstract properties were added/made obsolete since the creation of this guide.
-```
+```csharp
 using ECCLibrary;
 using UnityEngine;
 //any other necessary 'using statements'
@@ -52,7 +52,7 @@ using UnityEngine;
 * Access that creature asset instance and call its Patch method.
 
 ### Your main mod file should now look something like this:
-```
+```csharp
 using QModManager.API.ModLoading;
 using ECCLibrary;
 using UnityEngine;
