@@ -1,6 +1,11 @@
-**Notice: I will not cover the basics of AssetBundles. You can look that up on your own.**
+# Asset bundle basics
 
-## Creating AssetBundles for ECC
+Insert here
+
+# Creating AssetBundles for ECC
+
+## Things to keep in mind
+
 * Ensure the AssetBundle has a unique name (for example **not** something like `assets`).
   * Ensure all assets to be used are included in the bundle.
 * Tip: Tagging the "parent folder" of all your assets with an AssetBundle should include all files inside that folder in the built AssetBundle.
@@ -14,10 +19,12 @@
 * When you are done, build the AssetBundle.
 
 ## Including the AssetBundle in your mod folder
+
 * Create a folder in your mod folder called `Assets`.
 * Place the built AssetBundle inside the Assets folder.
 * It is not necessary to place the `.manifest` folder in the Assets folder.
 
 ## Loading the AssetBundle
+
 * Loading the AssetBundle is a simple task and is done by ECC for the most part.
 * Add this line to your patch method: `yourAssetBundle = ECCHelpers.LoadAssetBundleFromAssetsFolder(Assembly.GetExecutingAssembly(), "the name of your asset bundle");` and replace the `assetsFileName` parameter with the name of your AssetBundle file.
