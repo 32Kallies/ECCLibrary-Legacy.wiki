@@ -3,10 +3,10 @@ This wiki is work in progress. Feel free to contribute.
 [Home](https://github.com/LeeTwentyThree/ECCLibrary/wiki)
 
 ### Setting up an ECC mod
-* [Basic start guide](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Setting-up-a-mod-using-ECC)
+* [Start here](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Setting-up-a-mod-using-ECC)
 
 ### Unity setup
-* [Basics of asset bundles](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-&-loading-AssetBundles-for-ECC)
+* [Setting up your asset bundle](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-&-loading-AssetBundles-for-ECC)
 * [Creating a creature prefab](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-your-creature-prefab-in-unity)
 
 ### Creating a creature
