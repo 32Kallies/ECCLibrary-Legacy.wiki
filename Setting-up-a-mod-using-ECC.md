@@ -31,6 +31,7 @@ Note: The Unity audio system may soon become obsolete in terms of modding, as ne
 
 Example:
 ```
+csharp
 using QModManager.API.ModLoading;
 using ECCLibrary;
 using UnityEngine;
