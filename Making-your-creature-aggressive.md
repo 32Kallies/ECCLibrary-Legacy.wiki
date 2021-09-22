@@ -18,7 +18,9 @@ Remarks:
 
 ***
 
-```protected AggressiveWhenSeeTarget MakeAggressiveTo(float maxRange, int maxSearchRings, EcoTargetType ecoTarget, float hungerThreshold, float aggressionSpeed)```
+```csharp
+protected AggressiveWhenSeeTarget MakeAggressiveTo(float maxRange, int maxSearchRings, EcoTargetType ecoTarget, float hungerThreshold, float aggressionSpeed)
+```
 
 Call this method as many times as needed in your "AddCustomBehaviour" implementation. On the internal level, each call adds an AggressiveWhenSeeTarget component with values adjusted based on the given parameters.
 
@@ -40,13 +42,17 @@ Remarks:
 
 ***
 
-```public virtual AttackLastTargetSettings AttackSettings { get; }```
+```csharp
+public virtual AttackLastTargetSettings AttackSettings { get; }
+```
 
 A property that defines how this creature will attack things. You should override this so you can have fine control over how your creature works.
 
 ***
 
-```public virtual SmallVehicleAggressivenessSettings AggressivenessToSmallVehicles { get; }```
+```csharp
+public virtual SmallVehicleAggressivenessSettings AggressivenessToSmallVehicles { get; }
+```
 
 A property that defines the aggressiveness to small vehicles. This is very simple and the struct only takes in two parameters.
 
@@ -60,7 +66,7 @@ Remarks:
 # Example
 Below an example of the implementation of a creature that hunts the player, sharks, and small vehicles is shown.
 The code may look different if Properties were added/made obsolete since the creation of this guide.
-```
+```csharp
 ...
 
     public class ExampleShark : CreatureAsset
