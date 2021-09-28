@@ -29,3 +29,17 @@ Insert here
 
 * Loading the AssetBundle is a simple task and is done by ECC for the most part.
 * Add this line to your patch method: `yourAssetBundle = ECCHelpers.LoadAssetBundleFromAssetsFolder(Assembly.GetExecutingAssembly(), "the name of your asset bundle");` and replace the `assetsFileName` parameter with the name of your AssetBundle file.
+
+## Multiple AssetBundles
+
+Having multiple AssetBundles works perfectly fine. 
+
+There are some instances where you may want to consider having multiple AssetBundles:
+* You want a downloadable, optional add-on for your mod.
+* You have an AssetBundle from another modder or from the internet.
+* Your mod is exceptionally large.
+  * Splitting an AssetBundle into multiple AssetBundles might increase overall filesize because how the compression works.
+  * HOWEVER doing this is a lot more organized than having one massive AssetBundle.
+  * This also helps because build times of larger AssetBundles can be extremely long.
+    * When you have a single AssetBundle and make a single change, you have to wait for that entire AssetBundle to reconstruct itself.
+    * When you have multiple AssetBundles and make a change, you only have to wait for one of the small AssetBundles to reconstruct itself.
