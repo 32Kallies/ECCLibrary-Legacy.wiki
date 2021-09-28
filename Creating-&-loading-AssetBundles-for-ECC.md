@@ -21,7 +21,7 @@ Insert here
 ## Including the AssetBundle in your mod folder
 
 * Create a folder in your mod folder called `Assets`.
-* Place the built AssetBundle inside the Assets folder.
+* Place the built AssetBundle(s) inside the Assets folder.
 * It is not necessary to place the `.manifest` folder in the Assets folder.
   * This text file contains a list of all asset paths.
 
