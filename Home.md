@@ -1,4 +1,4 @@
-Welcome to the ECC (**E**el's **C**reature **C**reator, Lee23 backwards is 32Eel) Library wiki! I will use this to answer FAQs and give some small tutorials on certain things.
+Welcome to the ECC (**E**el's **C**reature **C**reator, Lee backwards is Eel) Library wiki! I will use this to answer FAQs and give some small tutorials on certain things.
 
 I am assuming you are here to create a creature-related mod or contribute to ECC Library. If not, I think you are in the wrong place.
 
