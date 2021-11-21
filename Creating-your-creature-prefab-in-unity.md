@@ -13,7 +13,7 @@ Make sure the creature has the materials set correctly. Ensure you're using the 
 ### Animator
 A good animator is a huge part of making a Subnautica creature look _good_. There are certain parameters that are set based on the creature's current state (look into the AnimateByVelocity component, which every fish has, with a decompiler), but I will go into that in another page.
 
-**A creature NEEDS an Animator somewhere in its hierarchy, most often to avoid NREs.**
+**A creature NEEDS an Animator somewhere in its hierarchy, in order to avoid NREs.**
 
 ## 3. Add colliders
 It really doesn't matter what type of collider(s) you add. Subnautica creatures are notorious for having hitboxes which are nothing more than a sphere around the head. If you've ever tried to scan a leviathan, you would know.
