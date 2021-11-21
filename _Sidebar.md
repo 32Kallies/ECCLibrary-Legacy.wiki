@@ -8,6 +8,7 @@ This wiki is work in progress. Feel free to contribute.
 ### Unity setup
 * [Setting up your asset bundle](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-&-loading-AssetBundles-for-ECC)
 * [Creating a creature prefab](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-your-creature-prefab-in-unity)
+* [Materials & Textures](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Materials-&-Textures)
 
 ### Creating a creature
 * [Getting the basics working](https://github.com/LeeTwentyThree/ECCLibrary/wiki/Creating-a-basic-creature)
