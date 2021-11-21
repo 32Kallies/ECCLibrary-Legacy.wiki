@@ -1,6 +1,11 @@
 # Asset bundle basics
 
+## Creating an AssetBundle with a script
+
 Insert here
+
+## Creating an AssetBundle with the AssetBundle Browser
+https://docs.unity3d.com/Packages/com.unity.assetbundlebrowser@1.7/manual/index.html
 
 # Creating AssetBundles for ECC
 
