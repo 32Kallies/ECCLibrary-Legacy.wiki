@@ -6,12 +6,12 @@ There are two main ways to go about placing creatures into the world. You can us
 
 In your CreatureAsset class, override the virtual CoordinatedSpawns property. Simply feed in a list of coordinates (and rotations if applicable), and your creatures should appear at said positions in the world.
 
-Example of Coordinated Spawns
+Example of Coordinated Spawns, this spawns 2 creatures around the origin of the map.
 ```csharp
 public override List<SpawnLocation> CoordinatedSpawns => new List<SpawnLocation>()
 {
-    new SpawnLocation(new Vector3(0f, 0f, 0f)),
-    new SpawnLocation(new Vector3(0f, -5f, 0f))
+    new SpawnLocation(new Vector3(1f, 0f, 0f)),
+    new SpawnLocation(new Vector3(0f, 0f, 1f))
 };
 ```
 
