@@ -21,7 +21,7 @@ Note that CoordinatedSpawns are an SMLHelper feature, not an ECCLibrary feature.
 
 ## Option 2: BiomesToSpawnIn override
 
-Use this option if you want your creatures to spawn in a variety of different locations. Most creatures use this.
+Use this option if you want your creatures to spawn in a variety of different locations, without manually defining spawn locations. Most creatures use this.
 
 Override this property in your CreatureAsset list, and simply add items to the list.
 
