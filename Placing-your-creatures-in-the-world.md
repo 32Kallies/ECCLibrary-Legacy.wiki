@@ -4,7 +4,7 @@ There are two main ways to go about placing creatures into the world. You can us
 
 ## Option 1: CoordinatedSpawns override
 
-Use this option if you want static spawn locations for your creature. Leviathans generally use this.
+Use this option if you want static spawn locations for your creature. Leviathans should use this.
 
 In your CreatureAsset class, override the virtual CoordinatedSpawns property. Simply feed in a list of coordinates (and rotations if applicable), and your creatures should appear at said positions in the world.
 
@@ -17,11 +17,11 @@ public override List<SpawnLocation> CoordinatedSpawns => new List<SpawnLocation>
 };
 ```
 
-Note that CoordinatedSpawns are an SMLHelper feature, not an ECCLibrary feature.
+Note that CoordinatedSpawns are an SMLHelper feature, and are neither a vanilla or ECCLibrary feature.
 
 ## Option 2: BiomesToSpawnIn override
 
-Use this option if you want your creatures to spawn in a variety of different locations, without manually defining spawn locations. Most creatures use this.
+Use this option if you want your creatures to spawn in a variety of different locations, without manually defining spawn locations. Most smaller creatures use this method of spawning.
 
 Override this property in your CreatureAsset list, and simply add items to the list.
 
