@@ -2,7 +2,7 @@
 
 ## Overview
 
-Asset bundles are created with Unity. They are used to import assets into the game. The AssetBundle must be made in a unity version which matches the version of Unity the game uses (with a bit of room for error). `2019.2.19f1` is the version of the Unity Editor that I use.
+Asset bundles are created with Unity. They are used to import assets into the game. The AssetBundle must be made in a version of the Unity Editor that matches the version of Unity the game uses (with a bit of room for error). `2019.2.19f1` is the version of the Unity Editor that I use.
 
 ## Creating an AssetBundle with a script
 
